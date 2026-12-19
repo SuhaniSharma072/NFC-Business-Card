@@ -3,13 +3,13 @@ title: "NFC Business Card"
 github: "https://github.com/SuhaniSharma072/NFC-Business-Card/tree/main"
 description: "This is a PCB NFC Business Card and  it can transmit a URL on tap and light up. I am building this as this is my first PCB ever and because this is a beginner project."
 created_at: "2026-11-24"
-total_time: "2h 36m"
+total_time: "3h 6m"
 ---
 
 # December 19, 2026: Rounded the Corners
 
 
-<img width="1368" height="956" alt="image" src="https://github.com/user-attachments/assets/cd73bcf0-c9f9-4c82-9aee-7f6abd5725fa" />
+<img width="1368" height="956" alt="image" src="https://fabricate.hackclub-assets.com/10392cb3bebb1f9408f7ffc7315ccbdfa3422912bebcfaa4d56898dbe8008b4a/image-png/cd73bcf0-c9f9-4c82-9aee-7f6abd5725fa.png" />
 
 # November 25, 2026: Finished The Schematic
 
@@ -23,7 +23,7 @@ total_time: "2h 36m"
 # November 25, 2026: Adding a QR Code and Custom Silkscreen Art
 
 
-<img width="870" height="636" alt="image" src="https://github.com/user-attachments/assets/c66e9ace-ccd8-48e1-b15a-35716a483483" />
+<img width="870" height="636" alt="image" src="https://fabricate.hackclub-assets.com/56a7e929c84442099b60e77d5054350f14a42b35ede8f742fa192e96b060e890/image-png/c66e9ace-ccd8-48e1-b15a-35716a483483.png" />
 
 # November 24, 2026: Finished The Schematic
 <!-- fabricate:entry 3873 -->
@@ -51,3 +51,12 @@ I added a QR code to the bottom-left corner of the card on the silkscreen layer.
 ![](https://fabricate.hackclub-assets.com/24458ad4c9c37a4284f38df1968ce80e65bf5b1d2a953746c4e5cbac16656ca1/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 19, 2026: Rounded the Corners
+<!-- fabricate:entry 6998 -->
+
+I worked on the PCB layout for my NFC business card in EasyEDA. I rounded the board's corners with the built-in Set Board Outline tool, changing it to a 88.9 × 50.8 mm round rectangle with a 3.175 mm corner radius. Then I ran a Design Rule Check and worked through the clearance errors it found.
+![](https://fabricate.hackclub-assets.com/01af1d90cf10b0df078eeaee2a3c6c0d2088b51766c413a46bcc9594852f20bd/image-png/image.png)
+
+**Total time spent: 30m**
+
