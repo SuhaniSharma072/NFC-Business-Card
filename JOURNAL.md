@@ -6,6 +6,11 @@ created_at: "2026-11-24"
 total_time: "2h 36m"
 ---
 
+# December 19, 2026: Rounded the Corners
+
+
+<img width="1368" height="956" alt="image" src="https://github.com/user-attachments/assets/cd73bcf0-c9f9-4c82-9aee-7f6abd5725fa" />
+
 # November 25, 2026: Finished The Schematic
 
 <img width="876" height="780" alt="image" src="https://fabricate.hackclub-assets.com/a79bd65691292a8f3c8245cb51729b83e3f968851bf5a548e42af5a264395995/image-png/b41a8775-379b-43e6-be19-313d8531a37c.png" />
